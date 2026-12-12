@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>電雞電子工作室</title><link href="https://elechick-studio.github.io/" rel="alternate"></link><link href="https://elechick-studio.github.io/feeds/all.atom.xml" rel="self"></link><id>https://elechick-studio.github.io/</id><updated>2026-07-25T00:00:00+08:00</updated><entry><title>邏輯閘教學示範板</title><link href="https://elechick-studio.github.io/Product/Logic_design.html" rel="alternate"></link><published>2026-07-23T00:00:00+08:00</published><updated>2026-07-25T00:00:00+08:00</updated><author><name>Ying-Chun Lin</name></author><id>tag:elechick-studio.github.io,2026-07-23:/Product/Logic_design.html</id><summary type="html">&lt;p&gt;專為高中生設計的邏輯閘教學示範板，利用簡單的接線演示五種邏輯閘(AND, OR, NAND, NOR, NOT)。&lt;/p&gt;
+</summary><content type="html">&lt;img alt="邏輯閘教學示範板 3D 圖：左側為 NOT 閘的兩顆 MOSFET，右側為 NAND/NOR 的四顆 MOSFET，兩側為輸入（5V、A、B、C）與輸出（OA、OBC、OUT）排針，右下為 LED" class="m-image" src="https://elechick-studio.github.io/data/Logic_design/logicdesign_3dviewer.webp" /&gt;
+&lt;p&gt;本產品可用於示範邏輯閘的邏輯函數，以及如何使用金屬氧化物半導體場效應電晶體(MOSFET)實作邏輯閘。
+本產品有六個電晶體，包含三個 N-Channel MOSFET 與三個 P-Channel MOSFET。
+此外，還有一個 LED 可以即時顯示邏輯閘的輸出邏輯值。
+部份電晶體之間的接線已經於示範板上完成，學生只須自行完成剩餘的接線，便能組合出五種不同的邏輯閘。
+關於接線的詳細步驟，可以參考接線範例(中文)或是 &lt;a href="https://elechick-studio.github.io/data/Logic_design/logicdesign.pdf"&gt;產品規格書&lt;/a&gt; (英文)。&lt;/p&gt;
+&lt;p&gt;本產品的六個電晶體分為兩組。
+左側的一組兩顆電晶體 (Group A) 已於示範板上組裝為 NOT 閘，其輸入為 A、輸出為 OA。
+Group A 可用於直接展示 NOT 閘之邏輯函數，或與右側的電晶體結合為 AND 閘或 OR 閘。
+右側的一組四顆電晶體 (Group BC) 已於示範板上完成部份接線，學生只須另行接妥三條連線，即可組裝出 NAND 閘與 NOR 閘。
+Group B 之輸出為 OBC。
+輸入 B 與輸入 C 分別於示範板上接至 Group BC 中的一對 N-P MOSFET。
+若要實作 AND 閘或 OR 閘，只須將 Group BC 接為 NAND 閘或 NOR 閘，再將輸出 OBC 接至 Group A 輸入 A，觀察輸入 B、C 與輸出 OA 的邏輯函數即可。&lt;/p&gt;
+&lt;img alt="示範板電路圖：Group A 以 BSS84 與 BSS138 組成 NOT 閘，Group BC 的四顆 MOSFET 可接成 NOR 或 NAND 閘，OUT 經 5.1 kΩ 電阻接到 LED" class="m-image" src="https://elechick-studio.github.io/data/Logic_design/logicdesign_schematic.webp" /&gt;
+&lt;p&gt;接妥 Group A、Group BC 中的連線後，可以將輸出 OA 或 OBC 接至 OUT，即可透過 LED 觀察輸出之邏輯值。&lt;/p&gt;
+&lt;section id="section-1"&gt;
+&lt;h2&gt;下載&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://elechick-studio.github.io/data/Logic_design/logicdesign.pdf"&gt;產品規格書(英文)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://elechick-studio.github.io/data/Logic_design/logicdesign_wiring.pdf"&gt;接線範例&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="section-2"&gt;
+&lt;h2&gt;連結&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.ruten.com.tw/item/22630185224904/"&gt;露天賣場購買連結&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+</content><category term="Product"></category><category term="數位邏輯"></category><category term="教學"></category></entry><entry><title>INA181 雙向類比電流感測模組</title><link href="https://elechick-studio.github.io/Product/ina181_breakout.html" rel="alternate"></link><published>2026-04-30T00:00:00+08:00</published><updated>2026-07-20T00:00:00+08:00</updated><author><name>Liang-Yu Chen</name></author><id>tag:elechick-studio.github.io,2026-04-30:/Product/ina181_breakout.html</id><summary type="html">&lt;p&gt;用來將電流訊號轉換為 ADC 能直接讀取的電壓訊號的雙向類比電流感測模組。&lt;/p&gt;
+</summary><content type="html">&lt;img alt="INA181 電流感測模組 PCB 圖，上方為 G、R、O、V 四個腳位，下方為電流輸入的 + 與 - 端子及電流檢測電阻" class="m-image" src="https://elechick-studio.github.io/data/ina181_breakout/ina181_pcb.webp" /&gt;
+&lt;p&gt;本模組是基於德州儀器 INA181A1 電流感測放大器所開發之雙向類比電流感測模組。
+本模組可將電流訊號轉換電壓訊號，提供微控制器的 ADC 讀取。
+本模組可測量雙向電流，並且將輸出電壓範圍置中於 1/2 VDD。
+這樣一來，負向電流所產生的輸出電壓會介於 0V ~ 1/2 VDD 之間，而非負的輸出電壓，方便微控制器 ADC 讀取。&lt;/p&gt;
+&lt;section id="section-1"&gt;
+&lt;h2&gt;特點&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;電流測量腳位共模電壓 -0.2V ~ 26V&lt;/li&gt;
+&lt;li&gt;完全類比操作，反應較 INA219 等數位模組快&lt;/li&gt;
+&lt;li&gt;輸出置中於 1/2 VDD&lt;/li&gt;
+&lt;li&gt;雙向電流測量能力&lt;/li&gt;
+&lt;li&gt;模組採 2.7V ~ 5.5V 供電&lt;/li&gt;
+&lt;/ul&gt;
+&lt;img alt="模組方塊圖：電流 I 流過檢測電阻 RS，放大器輸出接到 O；VOUT 為 O 對 G 的電壓，VDIFF 為 O 對 R 的電壓，供電 2.7~5.5 V" class="m-image" src="https://elechick-studio.github.io/data/ina181_breakout/ina181_module.webp" /&gt;
+&lt;p&gt;本模組的電流測量範圍是由電流檢測電阻值與模組供電電壓決定。
+若是搭配 200mΩ 電流檢測電阻與 3.3V 供電電壓，電流測量範圍為 ±0.4A。
+如需更大的測量範圍，可以降低電流檢測電阻值。
+有關本模組更詳細之操作，請參閱產品規格書(英文)。&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="section-2"&gt;
+&lt;h2&gt;下載&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://elechick-studio.github.io/data/ina181_breakout/ina181_breakout.pdf"&gt;產品規格書(英文)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="section-3"&gt;
+&lt;h2&gt;連結&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.ruten.com.tw/item/22630185263761/"&gt;露天賣場購買連結&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+</content><category term="Product"></category><category term="感測器"></category><category term="電源"></category></entry><entry><title>USB 3D 磁力計</title><link href="https://elechick-studio.github.io/Product/gauss_meter.html" rel="alternate"></link><published>2026-03-26T00:00:00+08:00</published><updated>2026-03-28T00:00:00+08:00</updated><author><name>Liang-Yu Chen</name></author><id>tag:elechick-studio.github.io,2026-03-26:/Product/gauss_meter.html</id><summary type="html">&lt;p&gt;可以和電腦連線並直接將測量結果儲存為 CSV 表格的 3D 磁力計。&lt;/p&gt;
+</summary><content type="html">&lt;p&gt;本產品是一個可以透過 USB 和電腦連線，並直接將測量結果儲存為 CSV 表格（可由 Excel 直接開啟）的 3D 磁力計。
+本產品是基於德州儀器 TMAG5170 霍爾磁力感測 IC，支援 ±300mT/±3000高斯的 3D 測量範圍。
+用於連線的電腦端軟體可以直接由 &lt;a href="https://github.com/light655/USB-3D-Gauss-Meter/releases/tag/v2.0.0"&gt;Github&lt;/a&gt; 下載，支援 Windows / MacOS / Linux 等作業系統。
+我們的連線軟體最高支援每秒紀錄 2500 筆 3D 測量資料。&lt;/p&gt;
+&lt;img alt="兩支 USB 3D 磁力計：左邊為電路板本體，右邊裝上黑色外殼，感測器位於細長探棒的前端" class="m-image" src="https://elechick-studio.github.io/data/gauss_meter/cover.webp" /&gt;
+&lt;p&gt;作者在高中時是 &lt;a href="https://typt.phy.ntnu.edu.tw/"&gt;徐有庠盃-臺灣青年學生物理辯論競賽(TYPT)&lt;/a&gt; 選手。
+當時在高中做實驗時，學校的磁力計因為單價高無法借出實驗室，且測量速度與無法將測量結果紀錄至電腦，造成實驗上許多不便。
+因此，作者便開始研究使用霍爾感測器 IC，起初撰寫了 &lt;a href="https://github.com/light655/arduino-tmag5170"&gt;arduino-tmag5170&lt;/a&gt; 與 &lt;a href="https://github.com/light655/pico-tmag5170"&gt;pico-tmag5170&lt;/a&gt; 函式庫供學弟妹使用。
+在大學時，則利用 STM32 將整個測量電路整合為一個手持儀器，並且開發了用於連線的電腦端軟體，讓沒有程式設計背景的高中生也能簡單上手。&lt;/p&gt;
+&lt;section id="section-1"&gt;
+&lt;h2&gt;電腦端軟體安裝&lt;/h2&gt;
+&lt;p&gt;如果您是使用 Windows 作業系統，我們提供預先編譯好的執行檔，不需要安裝 Python，請參考 &lt;a href="https://www.youtube.com/watch?v=kCA1quN0qew"&gt;這個影片&lt;/a&gt; 的安裝步驟。
+如果您是使用 MacOS / Linux 或是想要在 Windows 上以 Python 環境執行，請參考以下的步驟與指令。&lt;/p&gt;
+&lt;p&gt;首先，電腦端軟體的 Python 檔案可以由 &lt;a href="https://github.com/light655/USB-3D-Gauss-Meter/releases/tag/v2.0.0"&gt;Github&lt;/a&gt; 下載。
+電腦端軟體需要 Pyside6 與 pyserial 套件才可以執行，建議可以使用 Python 虛擬環境與 pip 安裝。
+請在終端機中執行以下三個指令。&lt;/p&gt;
+&lt;pre class="m-code"&gt;python3&lt;span class="w"&gt; &lt;/span&gt;-m&lt;span class="w"&gt; &lt;/span&gt;venv&lt;span class="w"&gt; &lt;/span&gt;gm_venv
+.&lt;span class="w"&gt; &lt;/span&gt;gm_venv/bin/activate
+pip3&lt;span class="w"&gt; &lt;/span&gt;install&lt;span class="w"&gt; &lt;/span&gt;-r&lt;span class="w"&gt; &lt;/span&gt;python-client/requirements.txt&lt;/pre&gt;
+&lt;p&gt;等待套件安裝完畢後，即可利用以下指令開始執行 USB 3D 高斯計的電腦端軟體。&lt;/p&gt;
+&lt;pre class="m-code"&gt;python3&lt;span class="w"&gt; &lt;/span&gt;gauss-meter-v2.py&lt;/pre&gt;
+&lt;/section&gt;
+&lt;section id="section-2"&gt;
+&lt;h2&gt;電腦端軟體使用說明&lt;/h2&gt;
+&lt;p&gt;首先，請選擇序列埠裝置，本產品會顯示為 STM32 Virtual ComPort。
+接下來，您可以選擇測量範圍：±75mT、±150mT 或 ±300mT。&lt;/p&gt;
+&lt;img alt="電腦端軟體畫面，可選擇序列埠、測量範圍、存檔路徑與取樣頻率，下方即時顯示 Bx、By、Bz（mT）" class="m-image" src="https://elechick-studio.github.io/data/gauss_meter/python_client.webp" /&gt;
+&lt;p&gt;本產品有兩個運作模式：即時顯示模式、紀錄儲存模式。
+在即時顯示模式下，USB 3D 磁力計所測量到的磁力資料會即時顯示在電腦螢幕上。
+在紀錄儲存模式下，USB 3D 磁力計所測量到的磁力資料會紀錄至 CSV 表格中。&lt;/p&gt;
+&lt;p&gt;紀錄儲存模式可以透過將 □ Save results 打勾開啟，並請選擇存檔的檔案名稱。
+軟體預設會儲存 1000 筆 3D 測量資料，如果需要紀錄更多筆測量資料，可以在文字框中打入欲儲存的筆數。
+接下來，請選擇紀錄的速度，目前支援的最高取樣頻率為每秒 2500 筆 3D 測量資料。&lt;/p&gt;
+&lt;p&gt;按下 Start 按鈕即可開始測量。
+測量會在達到目標的測量數量之後自動停下，或是可以按 Reset 按鈕強制停止。&lt;/p&gt;
+&lt;img alt="軟體存下的 CSV 檔，四欄依序為時間（µs）與 Bx、By、Bz（mT）" class="m-image" src="https://elechick-studio.github.io/data/gauss_meter/logged_data.webp" /&gt;
+&lt;p&gt;達到目標的測量資料數量之後，軟體會產生一個 CSV 檔案，裡面會有四列資料。
+第一列為時間軸，單位是微秒 (us)。
+後三列為三軸的磁通量密度，單位是毫特斯拉 (mT)。&lt;/p&gt;
+&lt;aside class="m-note m-danger"&gt;
+&lt;h3&gt;注意&lt;/h3&gt;
+&lt;p&gt;顯示在選單中的取樣頻率（例如 2500 ksps）僅為估計值，可能會因為 IC 公差而有誤差。
+因此，請使用 CSV 檔案中存下的時間軸，以獲得更精確的時間資訊。&lt;/p&gt;
+&lt;/aside&gt;
+&lt;/section&gt;
+&lt;section id="section-3"&gt;
+&lt;h2&gt;連結&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/light655/USB-3D-Gauss-Meter/"&gt;Github repository containing the hardware design, STM32 firmware and Python client.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.ti.com/lit/ds/symlink/tmag5170.pdf"&gt;Texas Instruments TMAG5170 Datasheet&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.ruten.com.tw/item/22629159752448/"&gt;露天賣場購買連結&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+</content><category term="Product"></category><category term="感測器"></category><category term="微控制器"></category><category term="教學"></category></entry><entry><title>TPS25200 可調式電子保險絲模組</title><link href="https://elechick-studio.github.io/Product/eFuse.html" rel="alternate"></link><published>2025-04-30T00:00:00+08:00</published><updated>2026-01-16T00:00:00+08:00</updated><author><name>Liang-Yu Chen</name></author><id>tag:elechick-studio.github.io,2025-04-30:/Product/eFuse.html</id><summary type="html">&lt;p&gt;用來保護電路，防止流過的電流過大，可以重複使用的電子保險絲模組。&lt;/p&gt;
+</summary><content type="html">&lt;img alt="TPS25200 電子保險絲模組，左側為輸入端子與重設按鈕，右側為輸出端子與調整電流上限的可變電阻" class="m-image" src="https://elechick-studio.github.io/data/eFuse/eFuse1.webp" /&gt;
+&lt;p&gt;當電路有電流過大或短路等風險時，需要一個能夠即時保護電源與負載的機制。
+TPS25200 可調式電子保險絲模組提供可調整電流上限的過電流保護功能。
+當電流超過電流限制臨界值並持續超過 8 毫秒時，本模組會切斷電流，保護電源與負載。
+當過載情況解除後，可透過按鈕進行重設，便可以重複使用電子保險絲。&lt;/p&gt;
+&lt;section id="section-1"&gt;
+&lt;h2&gt;特點&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;可調式電流限制臨界值：最高可達 2.9A&lt;/li&gt;
+&lt;li&gt;內建 MOSFET 開關：導通電阻值為 60mΩ&lt;/li&gt;
+&lt;li&gt;自動啟動功能（需搭配快速上升的輸入電壓，詳見規格書說明）&lt;/li&gt;
+&lt;li&gt;8ms 的濾除突波功能&lt;/li&gt;
+&lt;li&gt;3~5V 輸入電壓&lt;/li&gt;
+&lt;/ul&gt;
+&lt;img alt="兩片電子保險絲模組：上方為尚未焊上端子、按鈕與可變電阻的電路板，下方為完成的模組" class="m-image" src="https://elechick-studio.github.io/data/eFuse/eFuse2.webp" /&gt;
+&lt;p&gt;可以透過可變電阻調整電流限制臨界值，設定範圍為 100mA 至 2.9A 。
+當電流過大時，本模組會自動切斷電流，並亮起紅燈以示故障。
+在排除過電流或短路狀況後，按下模組上的按鈕即可重設電子保險絲。&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="section-2"&gt;
+&lt;h2&gt;下載&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://elechick-studio.github.io/data/eFuse/eFuse_datasheet.pdf"&gt;產品規格書(英文)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="section-3"&gt;
+&lt;h2&gt;連結&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.ruten.com.tw/item/22630178924431/"&gt;露天賣場購買連結&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+</content><category term="Product"></category><category term="電源"></category></entry><entry><title>十六進位七段顯示器</title><link href="https://elechick-studio.github.io/Product/L-02.html" rel="alternate"></link><published>2025-02-25T00:00:00+08:00</published><updated>2026-01-16T00:00:00+08:00</updated><author><name>Liang-Yu Chen</name></author><id>tag:elechick-studio.github.io,2025-02-25:/Product/L-02.html</id><summary type="html">&lt;p&gt;每次在麵包板上接一整排的LED跟電阻都會覺得很麻煩。
+因此，我們想到可以做一個能直接插在麵包板上，用8-bit匯流排顯示兩位數字的七段顯示器，
+此外，如果能直接用十六進位來顯示我們要的資料，開發起來會輕鬆許多。
+所以我們決定打造一款專為麵包板設計的 8 位元十六進位顯示器。&lt;/p&gt;
+</summary><content type="html">&lt;img alt="插在麵包板上的十六進位七段顯示器，以 8 條杜邦線接收輸入並顯示兩位數字" class="m-image" src="https://elechick-studio.github.io/data/L-02/BD5_8175.jpg" /&gt;
+&lt;p&gt;十六進位七段顯示器是基於Holtek HT66F3185的微控制器開發的。
+此模組有兩個模式，可以透過焊接模組背面的跳線選擇要使用的模式。
+不同的模式決定輸入的最高有效位（Most Significant Bit）要在最左邊或最右邊。&lt;/p&gt;
+&lt;section id="section-1"&gt;
+&lt;h2&gt;下載&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://elechick-studio.github.io/data/L-02/L-02.pdf"&gt;產品規格書(英文)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="section-2"&gt;
+&lt;h2&gt;連結&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;目前缺貨，暫無販售。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+</content><category term="Product"></category><category term="麵包板"></category><category term="數位邏輯"></category></entry><entry><title>正負雙軌麵包板電源供應器</title><link href="https://elechick-studio.github.io/Product/NVC_r2.html" rel="alternate"></link><published>2024-02-13T00:00:00+08:00</published><updated>2026-01-15T00:00:00+08:00</updated><author><name>Liang-Yu Chen</name></author><id>tag:elechick-studio.github.io,2024-02-13:/Product/NVC_r2.html</id><summary type="html">&lt;p&gt;以前看到需要正負雙軌供電的電路，都會因為沒辦法簡易產生正負供電，而無法嘗試。
+為了解決這個問題，我們設計了一個能夠從 USB 產生 ±5 V 的電源供應器。
+只要插上 USB Type-C，就會在麵包板的左側供應 -5 V，右側供應 +5 V。&lt;/p&gt;
+</summary><content type="html">&lt;img alt="插在麵包板上的正負雙軌電源供應器，板上有 USB Type-C 接頭、螺絲端子，以及切換 -5 V 或 +5 V 的短路帽" class="m-image" src="https://elechick-studio.github.io/data/NVC_R2/BD5_6192.jpg" /&gt;
+&lt;section id="section-2"&gt;
+&lt;h2&gt;功能說明&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;USB Type-C！&lt;/li&gt;
+&lt;li&gt;-5 V 最高提供 250 mA&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;本模組可以直接插在麵包板上，並且直接由 USB Type-C 提供電源給您的麵包板專案。
+在不需要 -5 V 供電時，可以透過模組左上角的短路帽，將麵包板左側的供電也設定為 +5V。
+麵包板左側在供應 -5 V 時，模組會亮起紅燈；而在供應 +5 V 時則會亮起綠燈。
+有關更詳細的說明與測試資料，請閱讀產品資料表。&lt;/p&gt;
+&lt;img alt="接上 USB-C 線的電源供應器，短路帽設在 -5 V，左側亮紅燈表示供應 -5 V，右側亮綠燈" class="m-image" src="https://elechick-studio.github.io/data/NVC_R2/BD5_6194.jpg" /&gt;
+&lt;/section&gt;
+&lt;section id="section-3"&gt;
+&lt;h2&gt;下載&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://elechick-studio.github.io/data/NVC_R2/NVC_R2.pdf"&gt;產品規格書(英文)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="section-4"&gt;
+&lt;h2&gt;連結&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.ruten.com.tw/item/22630179037493/"&gt;露天賣場購買連結&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+</content><category term="Product"></category><category term="麵包板"></category><category term="電源"></category></entry><entry><title>PMOD 16MB 記憶體模組</title><link href="https://elechick-studio.github.io/Product/PMOD_flash.html" rel="alternate"></link><published>2023-10-11T00:00:00+08:00</published><updated>2026-07-22T00:00:00+08:00</updated><author><name>Liang-Yu Chen</name></author><id>tag:elechick-studio.github.io,2023-10-11:/Product/PMOD_flash.html</id><summary type="html">&lt;p&gt;採用 PMOD 介面的 Winbond W25Q128JVSIQ 16MB 快閃記憶體模組，能直接連接 FPGA 使用。&lt;/p&gt;
+</summary><content type="html">&lt;img alt="PMOD 16MB 快閃記憶體模組，上方為 PMOD 排針，板上印有各腳位名稱" class="m-image" src="https://elechick-studio.github.io/data/PMOD_flash/PMOD_flash_cropped.jpg" /&gt;
+&lt;p&gt;本模組採用 PMOD 介面，支援多種 FPGA 開發板。
+W25Q128JVSIQ 快閃記憶體晶片的所有腳位皆已引出至排針上。
+本模組已在 IO2 與 IO3 兩個腳位加上上拉電阻，將 WS25Q128JVSIQ 晶片之寫入保護與重設功能解除。
+另外，模組外側的排針加了兩個引腳，除了直接連接 FPGA 使用以外，也能插入麵包板使用。&lt;/p&gt;
+&lt;section id="section-1"&gt;
+&lt;h2&gt;下載&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://elechick-studio.github.io/data/PMOD_flash/PMOD_flash.pdf"&gt;產品規格書(英文)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="section-2"&gt;
+&lt;h2&gt;連結&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.ruten.com.tw/item/22630203343211/"&gt;露天賣場購買連結&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+</content><category term="Product"></category><category term="麵包板"></category></entry><entry><title>Pico 除錯轉接板</title><link href="https://elechick-studio.github.io/Product/PDC.html" rel="alternate"></link><published>2023-08-23T00:00:00+08:00</published><updated>2026-07-22T00:00:00+08:00</updated><author><name>Liang-Yu Chen</name></author><id>tag:elechick-studio.github.io,2023-08-23:/Product/PDC.html</id><summary type="html">&lt;p&gt;由樹莓派（Raspberry Pi）開發的 RP2040 晶片具備許多功能，包括能夠模擬 SWD 介面，並作為其他 ARM 微控制器的除錯器（Debugger）。
+因此我設計了一張基於 RP2040 的板子來取代第二張 Pico ，不只解決連接兩張 Pico 造成接線雜亂的問題，也優化了原本 Pico 的功能。&lt;/p&gt;
+</summary><content type="html">&lt;figure class="m-figure"&gt;
+&lt;img alt="已焊上 Raspberry Pi Pico 的 Pico 除錯轉接板，左側有 USB-C 接頭與重置按鈕，右上為 BOOTSEL 按鈕" src="https://elechick-studio.github.io/data/PDC/PDC1.jpg" /&gt;
+&lt;figcaption&gt;已焊上 Raspberry Pi Pico 的 Pico 除錯轉接板&lt;div class="m-figure-description"&gt;
+這個配置可以用來除錯目標 Pico，透過除錯轉接板上的 USB-C 接頭與電腦連接。&lt;/div&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;透過 Pico 除錯轉接板，我們可以將目標 Pico 直接焊接在板子上，並利用 Raspberry Pi 官方撰寫的 Picoprobe 韌體來對目標 Pico 進行除錯。
+Pico 除錯轉接板為一款「二合一」的開發套件。
+由於對 Pico 進行除錯只需要用到 4 個 GPIO 引腳，其餘的 GPIO 皆已被引出，因此這張板子也能作為一般的開發板使用。
+這塊 PCB 的外觀尺寸專為相容 Arduino Uno 結構而設計，且特殊功能引腳（I2C、UART）的位置也經過重新佈局，以對齊 Arduino Uno 的相應位置。&lt;/p&gt;
+&lt;p&gt;我們對原本的 Raspberry Pi Pico 開發板進行了以下幾項優化：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;新增重置按鈕（Reset Button）： 我們不再需要用跳線將 RUN 引腳接地來重置微控制器。&lt;/li&gt;
+&lt;li&gt;配備 16MB Flash： 雖然 2MB 對於 Picoprobe 韌體來說已經绰绰有餘，但為了以防萬一，還是採用了容量更大的 Flash 晶片。&lt;/li&gt;
+&lt;li&gt;採用 USB-C 接頭： 再也不用擔心 USB 插頭插反了！&lt;/li&gt;
+&lt;li&gt;提供 2 個使用者 LED： 分別連接至 GPIO 24 與 GPIO 25。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure class="m-figure"&gt;
+&lt;img alt="作為開發板使用的 Pico 除錯轉接板，可見 Arduino Uno 排母、USB-C 接頭、DC 電源插座與 SWD 排針" src="https://elechick-studio.github.io/data/PDC/PDC2.jpg" /&gt;
+&lt;figcaption&gt;作為開發板使用的 Pico 除錯轉接板&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;section id="section-1"&gt;
+&lt;h2&gt;下載&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://elechick-studio.github.io/data/PDC/PDC_datasheet.pdf"&gt;產品規格書(英文)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="section-2"&gt;
+&lt;h2&gt;連結&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.ruten.com.tw/item/22630203425357/"&gt;露天賣場購買連結&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=gfvopzxL4c0"&gt;Video tutorial on how to solder the target Pico onto the Pico Debug Carrier&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+</content><category term="Product"></category><category term="微控制器"></category></entry><entry><title>LED八位元暫存器</title><link href="https://elechick-studio.github.io/Product/L-01.html" rel="alternate"></link><published>2023-08-01T00:00:00+08:00</published><updated>2026-07-22T00:00:00+08:00</updated><author><name>Liang-Yu Chen</name></author><id>tag:elechick-studio.github.io,2023-08-01:/Product/L-01.html</id><summary type="html">&lt;p&gt;這塊八位元的暫存器擴充板將74HC273 D-flip-flop 的 IC 和 LED 整合在一塊只比DIP-20大一點的印刷電路板上。
+74HC273上的所有腳位都拉出到排針上，並將上拉電阻連接在CLR腳位上來防止模組自行重置。&lt;/p&gt;
+</summary><content type="html">&lt;img alt="L-01 八位元暫存器模組，上排為 D0–D7 與 CLK 腳位，下排為 Q0–Q7、CLR 與 GND，中間是 8 顆輸出 LED" class="m-image" src="https://elechick-studio.github.io/data/L-01/L-01.jpg" /&gt;
+&lt;p&gt;這塊擴充板非常適合在麵包板上接邏輯電路，其特色在於我們能直接在擴充板上觀察暫存器的值，而非透過在麵包板上連接許多5mm LED和電阻來得知暫存器的值。
+另外，我們沒有照著 74HC273 的 IC 原本的腳位順序來設計這塊擴充板，而是重新排列腳位，使得輸入端與輸出端在兩側按照0到7的順序依序排列。&lt;/p&gt;
+&lt;section id="section-1"&gt;
+&lt;h2&gt;下載&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://elechick-studio.github.io/data/L-01/L-01.pdf"&gt;產品規格書(英文)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+&lt;section id="section-2"&gt;
+&lt;h2&gt;連結&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;目前缺貨，暫無販售。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/section&gt;
+</content><category term="Product"></category><category term="麵包板"></category><category term="數位邏輯"></category></entry></feed>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-tw" prefix="og: http://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8" />
+  <title>INA181 雙向類比電流感測模組 | 電雞電子工作室</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,400i,600,600i%7CSource+Code+Pro:400,400i,600" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600&amp;display=swap" />
+  <link rel="stylesheet" href="https://elechick-studio.github.io/static/m-dark.css" />
+  <link rel="stylesheet" href="https://elechick-studio.github.io/data/custom.css" />
+  <link rel="canonical" href="https://elechick-studio.github.io/Product/ina181_breakout.html" />
+  <link href="https://elechick-studio.github.io/feeds/all.atom.xml" type="application/atom+xml" rel="alternate" title="電雞電子工作室" />
+  <link href="https://elechick-studio.github.io/feeds/product.atom.xml" type="application/atom+xml" rel="alternate" title="電雞電子工作室 | Product" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#cb4b16" />
+  <meta name="description" content="以 TI INA181A1 製作的雙向類比電流感測模組，輸出置中於 1/2 VDD，2.7~5.5 V 供電，共模電壓 -0.2~26 V，可直接由微控制器 ADC 讀取。" />
+  <meta property="og:site_name" content="電雞電子工作室" />
+  <meta property="og:title" content="INA181 雙向類比電流感測模組" />
+  <meta name="twitter:title" content="INA181 雙向類比電流感測模組" />
+  <meta property="og:url" content="https://elechick-studio.github.io/Product/ina181_breakout.html" />
+  <meta property="og:description" content="用來將電流訊號轉換為 ADC 能直接讀取的電壓訊號的雙向類比電流感測模組。" />
+  <meta name="twitter:description" content="用來將電流訊號轉換為 ADC 能直接讀取的電壓訊號的雙向類比電流感測模組。" />
+  <meta name="twitter:card" content="summary" />
+  <meta property="og:type" content="article" />
+</head>
+<body>
+<header><nav id="navigation">
+  <div class="m-container">
+    <div class="m-row">
+      <a href="https://elechick-studio.github.io/" id="m-navbar-brand" class="m-col-t-9 m-col-m-none m-left-m">電雞電子工作室</a>
+      <a id="m-navbar-show" href="#navigation" title="Show navigation" class="m-col-t-3 m-hide-m m-text-right"></a>
+      <a id="m-navbar-hide" href="#" title="Hide navigation" class="m-col-t-3 m-hide-m m-text-right"></a>
+      <div id="m-navbar-collapse" class="m-col-t-12 m-show-m m-col-m-none m-right-m">
+        <div class="m-row">
+          <ol class="m-col-t-6 m-col-m-none">
+          </ol>
+          <ol class="m-col-t-6 m-col-m-none" start="1">
+            <li><a href="https://elechick-studio.github.io/Product/">產品</a></li>
+            <li><a href="https://www.ruten.com.tw/store/elechick_studio/">露天賣場</a></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav></header>
+<main>
+<div class="m-container">
+  <div class="m-row">
+    <article class="m-col-m-10 m-nopadb">
+      <header>
+        <h1><a href="https://elechick-studio.github.io/Product/ina181_breakout.html" rel="bookmark" title="Permalink to INA181 雙向類比電流感測模組">
+          INA181 雙向類比電流感測模組
+        </a></h1>
+        <p>用來將電流訊號轉換為 ADC 能直接讀取的電壓訊號的雙向類比電流感測模組。</p>
+      </header>
+      <div class="m-clearfix-l"></div>
+<!-- content -->
+<img alt="INA181 電流感測模組 PCB 圖，上方為 G、R、O、V 四個腳位，下方為電流輸入的 + 與 - 端子及電流檢測電阻" class="m-image" src="https://elechick-studio.github.io/data/ina181_breakout/ina181_pcb.webp" />
+<p>本模組是基於德州儀器 INA181A1 電流感測放大器所開發之雙向類比電流感測模組。
+本模組可將電流訊號轉換電壓訊號，提供微控制器的 ADC 讀取。
+本模組可測量雙向電流，並且將輸出電壓範圍置中於 1/2 VDD。
+這樣一來，負向電流所產生的輸出電壓會介於 0V ~ 1/2 VDD 之間，而非負的輸出電壓，方便微控制器 ADC 讀取。</p>
+<section id="section-1">
+<h2>特點</h2>
+<ul>
+<li>電流測量腳位共模電壓 -0.2V ~ 26V</li>
+<li>完全類比操作，反應較 INA219 等數位模組快</li>
+<li>輸出置中於 1/2 VDD</li>
+<li>雙向電流測量能力</li>
+<li>模組採 2.7V ~ 5.5V 供電</li>
+</ul>
+<img alt="模組方塊圖：電流 I 流過檢測電阻 RS，放大器輸出接到 O；VOUT 為 O 對 G 的電壓，VDIFF 為 O 對 R 的電壓，供電 2.7~5.5 V" class="m-image" src="https://elechick-studio.github.io/data/ina181_breakout/ina181_module.webp" />
+<p>本模組的電流測量範圍是由電流檢測電阻值與模組供電電壓決定。
+若是搭配 200mΩ 電流檢測電阻與 3.3V 供電電壓，電流測量範圍為 ±0.4A。
+如需更大的測量範圍，可以降低電流檢測電阻值。
+有關本模組更詳細之操作，請參閱產品規格書(英文)。</p>
+</section>
+<section id="section-2">
+<h2>下載</h2>
+<ul>
+<li><a href="https://elechick-studio.github.io/data/ina181_breakout/ina181_breakout.pdf">產品規格書(英文)</a></li>
+</ul>
+</section>
+<section id="section-3">
+<h2>連結</h2>
+<ul>
+<li><a href="https://www.ruten.com.tw/item/22630185263761/">露天賣場購買連結</a></li>
+</ul>
+</section>
+<!-- /content -->
+      <footer>
+        <p>Posted by <a href="https://elechick-studio.github.io/author/liang-yu-chen.html">Liang-Yu Chen</a> on <time datetime="2026-04-30T00:00:00+08:00">Thu 30 April 2026</time> in <a href="https://elechick-studio.github.io/Product/">Product</a>. <span class="m-label m-success">updated <time datetime="2026-07-20T00:00:00+08:00">Mon 20 July 2026</time></span> Tags: <a href="https://elechick-studio.github.io/tag/gan-ce-qi.html">感測器</a>, <a href="https://elechick-studio.github.io/tag/dian-yuan.html">電源</a>.</p>
+      </footer>
+    </article>
+<!--     <nav class="m-navpanel m-col-m-2">
+      <h3>Categories</h3>
+      <ol class="m-block-bar-m">
+        <li><a href="https://elechick-studio.github.io/Product/">Product</a></li>
+      </ol>
+      <h3>Tag cloud</h3>
+      <ul class="m-tagcloud">
+        <li class="m-tag-4"><a href="https://elechick-studio.github.io/tag/dian-yuan.html">電源</a></li>
+        <li class="m-tag-3"><a href="https://elechick-studio.github.io/tag/gan-ce-qi.html">感測器</a></li>
+        <li class="m-tag-3"><a href="https://elechick-studio.github.io/tag/jiao-xue.html">教學</a></li>
+        <li class="m-tag-5"><a href="https://elechick-studio.github.io/tag/mian-bao-ban.html">麵包板</a></li>
+        <li class="m-tag-4"><a href="https://elechick-studio.github.io/tag/shu-wei-luo-ji.html">數位邏輯</a></li>
+        <li class="m-tag-3"><a href="https://elechick-studio.github.io/tag/wei-kong-zhi-qi.html">微控制器</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+ -->
+</main>
+<footer><nav>
+  <div class="m-container">
+    <div class="m-row">
+      <div class="m-col-l-10 m-push-l-1">
+        <p>電雞電子工作室，統一編號：61210046。 Powered by <a href="https://getpelican.com">Pelican</a> and <a href="https://mcss.mosra.cz">m.css</a>.
+        <a href="/feeds/all.atom.xml">Atom feed</a></p>
+      </div>
+    </div>
+  </div>
+</nav></footer>
+</body>
+</html>

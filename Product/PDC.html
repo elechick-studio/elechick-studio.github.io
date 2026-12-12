@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-tw" prefix="og: http://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pico 除錯轉接板 | 電雞電子工作室</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,400i,600,600i%7CSource+Code+Pro:400,400i,600" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600&amp;display=swap" />
+  <link rel="stylesheet" href="https://elechick-studio.github.io/static/m-dark.css" />
+  <link rel="stylesheet" href="https://elechick-studio.github.io/data/custom.css" />
+  <link rel="canonical" href="https://elechick-studio.github.io/Product/PDC.html" />
+  <link href="https://elechick-studio.github.io/feeds/all.atom.xml" type="application/atom+xml" rel="alternate" title="電雞電子工作室" />
+  <link href="https://elechick-studio.github.io/feeds/product.atom.xml" type="application/atom+xml" rel="alternate" title="電雞電子工作室 | Product" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#cb4b16" />
+  <meta name="description" content="以 RP2040 執行 Picoprobe 的 Raspberry Pi Pico 除錯轉接板，可直接焊上目標 Pico，具 USB-C、重置按鈕與 16MB Flash，外型相容 Arduino Uno。" />
+  <meta property="og:site_name" content="電雞電子工作室" />
+  <meta property="og:title" content="Pico 除錯轉接板" />
+  <meta name="twitter:title" content="Pico 除錯轉接板" />
+  <meta property="og:url" content="https://elechick-studio.github.io/Product/PDC.html" />
+  <meta property="og:description" content="由樹莓派（Raspberry Pi）開發的 RP2040 晶片具備許多功能，包括能夠模擬 SWD 介面，並作為其他 ARM 微控制器的除錯器（Debugger）。 因此我設計了一張基於 RP2040 的板子來取代第二張 Pico ，不只解決連接兩張 Pico 造成接線雜亂的問題，也優化了原本 Pico 的功能。" />
+  <meta name="twitter:description" content="由樹莓派（Raspberry Pi）開發的 RP2040 晶片具備許多功能，包括能夠模擬 SWD 介面，並作為其他 ARM 微控制器的除錯器（Debugger）。 因此我設計了一張基於 RP2040 的板子來取代第二張 Pico ，不只解決連接兩張 Pico 造成接線雜亂的問題，也優化了原本 Pico 的功能。" />
+  <meta name="twitter:card" content="summary" />
+  <meta property="og:type" content="article" />
+</head>
+<body>
+<header><nav id="navigation">
+  <div class="m-container">
+    <div class="m-row">
+      <a href="https://elechick-studio.github.io/" id="m-navbar-brand" class="m-col-t-9 m-col-m-none m-left-m">電雞電子工作室</a>
+      <a id="m-navbar-show" href="#navigation" title="Show navigation" class="m-col-t-3 m-hide-m m-text-right"></a>
+      <a id="m-navbar-hide" href="#" title="Hide navigation" class="m-col-t-3 m-hide-m m-text-right"></a>
+      <div id="m-navbar-collapse" class="m-col-t-12 m-show-m m-col-m-none m-right-m">
+        <div class="m-row">
+          <ol class="m-col-t-6 m-col-m-none">
+          </ol>
+          <ol class="m-col-t-6 m-col-m-none" start="1">
+            <li><a href="https://elechick-studio.github.io/Product/">產品</a></li>
+            <li><a href="https://www.ruten.com.tw/store/elechick_studio/">露天賣場</a></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav></header>
+<main>
+<div class="m-container">
+  <div class="m-row">
+    <article class="m-col-m-10 m-nopadb">
+      <header>
+        <h1><a href="https://elechick-studio.github.io/Product/PDC.html" rel="bookmark" title="Permalink to Pico 除錯轉接板">
+          Pico 除錯轉接板
+        </a></h1>
+        <p>由樹莓派（Raspberry Pi）開發的 RP2040 晶片具備許多功能，包括能夠模擬 SWD 介面，並作為其他 ARM 微控制器的除錯器（Debugger）。
+        因此我設計了一張基於 RP2040 的板子來取代第二張 Pico ，不只解決連接兩張 Pico 造成接線雜亂的問題，也優化了原本 Pico 的功能。</p>
+      </header>
+      <div class="m-clearfix-l"></div>
+<!-- content -->
+<figure class="m-figure">
+<img alt="已焊上 Raspberry Pi Pico 的 Pico 除錯轉接板，左側有 USB-C 接頭與重置按鈕，右上為 BOOTSEL 按鈕" src="https://elechick-studio.github.io/data/PDC/PDC1.jpg" />
+<figcaption>已焊上 Raspberry Pi Pico 的 Pico 除錯轉接板<div class="m-figure-description">
+這個配置可以用來除錯目標 Pico，透過除錯轉接板上的 USB-C 接頭與電腦連接。</div>
+</figcaption>
+</figure>
+<p>透過 Pico 除錯轉接板，我們可以將目標 Pico 直接焊接在板子上，並利用 Raspberry Pi 官方撰寫的 Picoprobe 韌體來對目標 Pico 進行除錯。
+Pico 除錯轉接板為一款「二合一」的開發套件。
+由於對 Pico 進行除錯只需要用到 4 個 GPIO 引腳，其餘的 GPIO 皆已被引出，因此這張板子也能作為一般的開發板使用。
+這塊 PCB 的外觀尺寸專為相容 Arduino Uno 結構而設計，且特殊功能引腳（I2C、UART）的位置也經過重新佈局，以對齊 Arduino Uno 的相應位置。</p>
+<p>我們對原本的 Raspberry Pi Pico 開發板進行了以下幾項優化：</p>
+<ul>
+<li>新增重置按鈕（Reset Button）： 我們不再需要用跳線將 RUN 引腳接地來重置微控制器。</li>
+<li>配備 16MB Flash： 雖然 2MB 對於 Picoprobe 韌體來說已經绰绰有餘，但為了以防萬一，還是採用了容量更大的 Flash 晶片。</li>
+<li>採用 USB-C 接頭： 再也不用擔心 USB 插頭插反了！</li>
+<li>提供 2 個使用者 LED： 分別連接至 GPIO 24 與 GPIO 25。</li>
+</ul>
+<figure class="m-figure">
+<img alt="作為開發板使用的 Pico 除錯轉接板，可見 Arduino Uno 排母、USB-C 接頭、DC 電源插座與 SWD 排針" src="https://elechick-studio.github.io/data/PDC/PDC2.jpg" />
+<figcaption>作為開發板使用的 Pico 除錯轉接板</figcaption>
+</figure>
+<section id="section-1">
+<h2>下載</h2>
+<ul>
+<li><a href="https://elechick-studio.github.io/data/PDC/PDC_datasheet.pdf">產品規格書(英文)</a></li>
+</ul>
+</section>
+<section id="section-2">
+<h2>連結</h2>
+<ul>
+<li><a href="https://www.ruten.com.tw/item/22630203425357/">露天賣場購買連結</a></li>
+<li><a href="https://www.youtube.com/watch?v=gfvopzxL4c0">Video tutorial on how to solder the target Pico onto the Pico Debug Carrier</a></li>
+</ul>
+</section>
+<!-- /content -->
+      <footer>
+        <p>Posted by <a href="https://elechick-studio.github.io/author/liang-yu-chen.html">Liang-Yu Chen</a> on <time datetime="2023-08-23T00:00:00+08:00">Wed 23 August 2023</time> in <a href="https://elechick-studio.github.io/Product/">Product</a>. <span class="m-label m-success">updated <time datetime="2026-07-22T00:00:00+08:00">Wed 22 July 2026</time></span> Tags: <a href="https://elechick-studio.github.io/tag/wei-kong-zhi-qi.html">微控制器</a>.</p>
+      </footer>
+    </article>
+<!--     <nav class="m-navpanel m-col-m-2">
+      <h3>Categories</h3>
+      <ol class="m-block-bar-m">
+        <li><a href="https://elechick-studio.github.io/Product/">Product</a></li>
+      </ol>
+      <h3>Tag cloud</h3>
+      <ul class="m-tagcloud">
+        <li class="m-tag-4"><a href="https://elechick-studio.github.io/tag/dian-yuan.html">電源</a></li>
+        <li class="m-tag-3"><a href="https://elechick-studio.github.io/tag/gan-ce-qi.html">感測器</a></li>
+        <li class="m-tag-3"><a href="https://elechick-studio.github.io/tag/jiao-xue.html">教學</a></li>
+        <li class="m-tag-5"><a href="https://elechick-studio.github.io/tag/mian-bao-ban.html">麵包板</a></li>
+        <li class="m-tag-4"><a href="https://elechick-studio.github.io/tag/shu-wei-luo-ji.html">數位邏輯</a></li>
+        <li class="m-tag-3"><a href="https://elechick-studio.github.io/tag/wei-kong-zhi-qi.html">微控制器</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+ -->
+</main>
+<footer><nav>
+  <div class="m-container">
+    <div class="m-row">
+      <div class="m-col-l-10 m-push-l-1">
+        <p>電雞電子工作室，統一編號：61210046。 Powered by <a href="https://getpelican.com">Pelican</a> and <a href="https://mcss.mosra.cz">m.css</a>.
+        <a href="/feeds/all.atom.xml">Atom feed</a></p>
+      </div>
+    </div>
+  </div>
+</nav></footer>
+</body>
+</html>
